@@ -1,4 +1,4 @@
-:HL["/robot-bench-site/_next/static/chunks/17q6z95ctodq9.css","style"]
+:HL["/robot-bench-site/_next/static/chunks/04b8qdq43kdbe.css","style"]
 :HL["/robot-bench-site/_next/static/media/660acf689794c992-s.p.2_mbdogr7ni8i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/robot-bench-site/_next/static/media/73c8302d2fdfe340-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/robot-bench-site/_next/static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"block-claude-opus-5-6","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"reports","h":262208,"c":"$Q2"}]]
-0:{"b":"Hqxh2h8D2SOWQevkNGyEZ","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"LyvLRyIUeVPf1oxQMUjd_","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

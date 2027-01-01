@@ -1,4 +1,4 @@
-:HL["/robot-bench-site/_next/static/chunks/17q6z95ctodq9.css","style"]
+:HL["/robot-bench-site/_next/static/chunks/04b8qdq43kdbe.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"Hqxh2h8D2SOWQevkNGyEZ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"LyvLRyIUeVPf1oxQMUjd_","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
