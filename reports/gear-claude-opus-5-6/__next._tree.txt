@@ -1,4 +1,4 @@
-:HL["/robot-bench-site/_next/static/chunks/06upvjlzyvs2h.css","style"]
+:HL["/robot-bench-site/_next/static/chunks/29rlc9b54g-mu.css","style"]
 :HL["/robot-bench-site/_next/static/media/660acf689794c992-s.p.2_mbdogr7ni8i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/robot-bench-site/_next/static/media/73c8302d2fdfe340-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/robot-bench-site/_next/static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"gear-claude-opus-5-6","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"reports","h":262208,"c":"$Q2"}]]
-0:{"b":"vSBJzSE0BE8dFwfmjfTW-","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"vda-2XJrx-y2CWORC7tb_","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
